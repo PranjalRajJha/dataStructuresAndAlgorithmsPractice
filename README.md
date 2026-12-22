@@ -1,0 +1,227 @@
+<div align="center">
+
+# 🧠 DSA — LeetCode Solutions
+
+**My journey through Data Structures & Algorithms, one problem at a time.**
+Solutions are written in **C++** and synced automatically from LeetCode with [LeetSync](https://github.com/LeetSync/LeetSync).
+
+[![LeetCode](https://img.shields.io/badge/LeetCode-pranjal__raj__jha-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/pranjal_raj_jha/)
+![Solved](https://img.shields.io/badge/Solved-42-blue?style=for-the-badge&logo=leetcode&logoColor=white)
+![Easy](https://img.shields.io/badge/Easy-22-brightgreen?style=for-the-badge)
+![Medium](https://img.shields.io/badge/Medium-19-orange?style=for-the-badge)
+![Hard](https://img.shields.io/badge/Hard-1-red?style=for-the-badge)
+![In Repo](https://img.shields.io/badge/In%20Repo-42-blueviolet?style=for-the-badge&logo=github)
+![Language](https://img.shields.io/badge/C++-100%25-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+
+![Last Commit](https://img.shields.io/github/last-commit/PranjalRajJha/dsa?style=flat-square)
+![Repo Size](https://img.shields.io/github/repo-size/PranjalRajJha/dsa?style=flat-square)
+![Stars](https://img.shields.io/github/stars/PranjalRajJha/dsa?style=flat-square)
+
+</div>
+
+---
+
+## 📊 Progress Overview
+
+### 🎯 Goal: 100 Problems
+
+<sub>Counts come from my [LeetCode profile](https://leetcode.com/u/pranjal_raj_jha/): <b>42</b> solved, all stored in this repo.</sub>
+
+```
+Overall   [█████████████████░░░░░░░░░░░░░░░░░░░░░░░]  42 / 100   (42%)
+Easy      [█████████████████████████████░░░░░░░░░░░]  22 / 30    (73%)
+Medium    [███████████████░░░░░░░░░░░░░░░░░░░░░░░░░]  19 / 50    (38%)
+Hard      [██░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░]   1 / 20    (5%)
+```
+
+### 🥧 Difficulty Split
+
+```mermaid
+pie showData
+    title Problems by Difficulty
+    "Easy" : 22
+    "Medium" : 19
+    "Hard" : 1
+```
+
+### 🧩 Topics Covered
+
+```mermaid
+pie showData
+    title Problems by Topic (LeetCode tags)
+    "Array" : 29
+    "Two Pointers" : 13
+    "Binary Search" : 10
+    "Dynamic Programming" : 7
+    "Hash Table" : 7
+    "Math" : 7
+    "String" : 5
+    "Sorting" : 5
+    "Linked List" : 4
+    "Recursion" : 4
+```
+
+| Topic | Progress | Solved |
+|:--|:--|:--:|
+| 📦 Array | ![](https://geps.dev/progress/100) | 29 |
+| 👉 Two Pointers | ![](https://geps.dev/progress/45) | 13 |
+| 🔍 Binary Search | ![](https://geps.dev/progress/34) | 10 |
+| 🧮 Dynamic Programming | ![](https://geps.dev/progress/24) | 7 |
+| #️⃣ Hash Table | ![](https://geps.dev/progress/24) | 7 |
+| ➗ Math | ![](https://geps.dev/progress/24) | 7 |
+| 🔤 String | ![](https://geps.dev/progress/17) | 5 |
+| 📶 Sorting | ![](https://geps.dev/progress/17) | 5 |
+| 🔗 Linked List | ![](https://geps.dev/progress/14) | 4 |
+| ♻️ Recursion | ![](https://geps.dev/progress/14) | 4 |
+| ✂️ Divide and Conquer | ![](https://geps.dev/progress/14) | 4 |
+| 🧠 Bit Manipulation | ![](https://geps.dev/progress/10) | 3 |
+| 🔲 Matrix | ![](https://geps.dev/progress/10) | 3 |
+| 🌳 Backtracking | ![](https://geps.dev/progress/7) | 2 |
+| 📚 Stack | ![](https://geps.dev/progress/7) | 2 |
+| 🎮 Simulation | ![](https://geps.dev/progress/7) | 2 |
+| 💰 Greedy | ![](https://geps.dev/progress/3) | 1 |
+| 📉 Monotonic Stack | ![](https://geps.dev/progress/3) | 1 |
+
+<sub>Bars are relative to the most-practised topic (Array). A problem can have several tags.</sub>
+
+### 📈 Cumulative Progress
+
+```mermaid
+xychart-beta
+    title "Problems Solved Over Time"
+    x-axis ["Sep '25", "Sep 8", "Nov 6", "Nov 7", "Nov 8", "Nov 9", "Nov 10", "Nov 11", "Nov 12", "Nov 13", "Nov 14", "Nov 16", "Nov 17", "Nov 18", "Nov 20", "Nov 21", "Nov 22", "Nov 23", "Nov 25", "Nov 26", "Nov 27", "Dec 20", "Dec 21", "Dec 22"]
+    y-axis "Total Solved" 0 --> 45
+    bar [3, 4, 6, 12, 15, 17, 18, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 35, 36, 37, 38, 39, 42]
+    line [3, 4, 6, 12, 15, 17, 18, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 35, 36, 37, 38, 39, 42]
+```
+
+### ⚡ Performance Snapshot
+
+- 🏆 **9 / 12** LeetSync-synced solutions run in **0 ms** (beats 100% on runtime)
+- 💾 Best memory: **Subsets** — beats **86.40%**
+- 🛠️ Needs a revisit: **3Sum** (59 ms, 19.46%) and **Fibonacci Number** (13 ms, 24.79%)
+
+---
+
+## ✅ Solved Problems
+
+<sub>✳️ = solved before LeetSync was set up; the solution here is a rewritten version, so there are no runtime stats.</sub>
+
+| # | Problem | Difficulty | Topic | Runtime | Memory | Solution |
+|:--:|:--|:--:|:--|:--:|:--:|:--:|
+| 1 | [Two Sum](https://leetcode.com/problems/two-sum) ✳️ | ![Easy](https://img.shields.io/badge/-Easy-brightgreen) | Array, Hash Table | — | — | [C++](./1-two-sum/two-sum.cpp) |
+| 11 | [Container With Most Water](https://leetcode.com/problems/container-with-most-water) ✳️ | ![Medium](https://img.shields.io/badge/-Medium-orange) | Array, Two Pointers, Greedy | — | — | [C++](./11-container-with-most-water/container-with-most-water.cpp) |
+| 13 | [Roman to Integer](https://leetcode.com/problems/roman-to-integer) | ![Easy](https://img.shields.io/badge/-Easy-brightgreen) | Hashing, String | — | — | [📄](./13-roman-to-integer) |
+| 15 | [3Sum](https://leetcode.com/problems/3sum) | ![Medium](https://img.shields.io/badge/-Medium-orange) | Array, Two Pointers | 59 ms (19.46%) | 30.9 MB (21.30%) | [C++](./15-3sum/3sum.cpp) |
+| 19 | [Remove Nth Node From End of List](https://leetcode.com/problems/remove-nth-node-from-end-of-list) | ![Medium](https://img.shields.io/badge/-Medium-orange) | Linked List, Two Pointers | 0 ms (100%) | 15 MB (25.81%) | [C++](./19-remove-nth-node-from-end-of-list/remove-nth-node-from-end-of-list.cpp) |
+| 26 | [Remove Duplicates from Sorted Array](https://leetcode.com/problems/remove-duplicates-from-sorted-array) ✳️ | ![Easy](https://img.shields.io/badge/-Easy-brightgreen) | Array, Two Pointers | — | — | [C++](./26-remove-duplicates-from-sorted-array/remove-duplicates-from-sorted-array.cpp) |
+| 33 | [Search in Rotated Sorted Array](https://leetcode.com/problems/search-in-rotated-sorted-array) ✳️ | ![Medium](https://img.shields.io/badge/-Medium-orange) | Binary Search | — | — | [C++](./33-search-in-rotated-sorted-array/search-in-rotated-sorted-array.cpp) |
+| 34 | [Find First and Last Position of Element in Sorted Array](https://leetcode.com/problems/find-first-and-last-position-of-element-in-sorted-array) | ![Medium](https://img.shields.io/badge/-Medium-orange) | Binary Search | 0 ms (100%) | 17.7 MB (15.65%) | [C++](./34-find-first-and-last-position-of-element-in-sorted-array/find-first-and-last-position-of-element-in-sorted-array.cpp) |
+| 35 | [Search Insert Position](https://leetcode.com/problems/search-insert-position) ✳️ | ![Easy](https://img.shields.io/badge/-Easy-brightgreen) | Binary Search | — | — | [C++](./35-search-insert-position/search-insert-position.cpp) |
+| 39 | [Combination Sum](https://leetcode.com/problems/combination-sum) ✳️ | ![Medium](https://img.shields.io/badge/-Medium-orange) | Backtracking | — | — | [C++](./39-combination-sum/combination-sum.cpp) |
+| 42 | [Trapping Rain Water](https://leetcode.com/problems/trapping-rain-water) ✳️ | ![Hard](https://img.shields.io/badge/-Hard-red) | Array, Two Pointers | — | — | [C++](./42-trapping-rain-water/trapping-rain-water.cpp) |
+| 48 | [Rotate Image](https://leetcode.com/problems/rotate-image) ✳️ | ![Medium](https://img.shields.io/badge/-Medium-orange) | Matrix, Math | — | — | [C++](./48-rotate-image/rotate-image.cpp) |
+| 50 | [Pow(x, n)](https://leetcode.com/problems/powx-n) | ![Medium](https://img.shields.io/badge/-Medium-orange) | Recursion, Math | 0 ms (100%) | 8.6 MB (61.40%) | [C++](./50-powx-n/powx-n.cpp) |
+| 53 | [Maximum Subarray](https://leetcode.com/problems/maximum-subarray) ✳️ | ![Medium](https://img.shields.io/badge/-Medium-orange) | Array, DP (Kadane) | — | — | [C++](./53-maximum-subarray/maximum-subarray.cpp) |
+| 54 | [Spiral Matrix](https://leetcode.com/problems/spiral-matrix) ✳️ | ![Medium](https://img.shields.io/badge/-Medium-orange) | Matrix, Simulation | — | — | [C++](./54-spiral-matrix/spiral-matrix.cpp) |
+| 70 | [Climbing Stairs](https://leetcode.com/problems/climbing-stairs) ✳️ | ![Easy](https://img.shields.io/badge/-Easy-brightgreen) | DP, Recursion | — | — | [C++](./70-climbing-stairs/climbing-stairs.cpp) |
+| 78 | [Subsets](https://leetcode.com/problems/subsets) | ![Medium](https://img.shields.io/badge/-Medium-orange) | Backtracking, Bit Manipulation | 0 ms (100%) | 9.7 MB (86.40%) | [C++](./78-subsets/subsets.cpp) |
+| 118 | [Pascal's Triangle](https://leetcode.com/problems/pascals-triangle) | ![Easy](https://img.shields.io/badge/-Easy-brightgreen) | Array, DP | 0 ms (100%) | 9.8 MB (25.50%) | [C++](./118-pascals-triangle/pascals-triangle.cpp) |
+| 121 | [Best Time to Buy and Sell Stock](https://leetcode.com/problems/best-time-to-buy-and-sell-stock) ✳️ | ![Easy](https://img.shields.io/badge/-Easy-brightgreen) | Array, DP | — | — | [C++](./121-best-time-to-buy-and-sell-stock/best-time-to-buy-and-sell-stock.cpp) |
+| 125 | [Valid Palindrome](https://leetcode.com/problems/valid-palindrome) ✳️ | ![Easy](https://img.shields.io/badge/-Easy-brightgreen) | Two Pointers, String | — | — | [C++](./125-valid-palindrome/valid-palindrome.cpp) |
+| 152 | [Maximum Product Subarray](https://leetcode.com/problems/maximum-product-subarray) ✳️ | ![Medium](https://img.shields.io/badge/-Medium-orange) | Array, DP | — | — | [C++](./152-maximum-product-subarray/maximum-product-subarray.cpp) |
+| 167 | [Two Sum II - Input Array Is Sorted](https://leetcode.com/problems/two-sum-ii-input-array-is-sorted) ✳️ | ![Medium](https://img.shields.io/badge/-Medium-orange) | Array, Two Pointers | — | — | [C++](./167-two-sum-ii-input-array-is-sorted/two-sum-ii-input-array-is-sorted.cpp) |
+| 169 | [Majority Element](https://leetcode.com/problems/majority-element) ✳️ | ![Easy](https://img.shields.io/badge/-Easy-brightgreen) | Array, Boyer–Moore Voting | — | — | [C++](./169-majority-element/majority-element.cpp) |
+| 189 | [Rotate Array](https://leetcode.com/problems/rotate-array) ✳️ | ![Medium](https://img.shields.io/badge/-Medium-orange) | Array, Two Pointers | — | — | [C++](./189-rotate-array/rotate-array.cpp) |
+| 191 | [Number of 1 Bits](https://leetcode.com/problems/number-of-1-bits) ✳️ | ![Easy](https://img.shields.io/badge/-Easy-brightgreen) | Bit Manipulation | — | — | [C++](./191-number-of-1-bits/number-of-1-bits.cpp) |
+| 205 | [Isomorphic Strings](https://leetcode.com/problems/isomorphic-strings) | ![Easy](https://img.shields.io/badge/-Easy-brightgreen) | Hashing, String | 0 ms (100%) | 9.2 MB (74.33%) | [C++](./205-isomorphic-strings/isomorphic-strings.cpp) |
+| 206 | [Reverse Linked List](https://leetcode.com/problems/reverse-linked-list) | ![Easy](https://img.shields.io/badge/-Easy-brightgreen) | Linked List | 0 ms (100%) | 13.2 MB (73.29%) | [C++](./206-reverse-linked-list/reverse-linked-list.cpp) |
+| 217 | [Contains Duplicate](https://leetcode.com/problems/contains-duplicate) ✳️ | ![Easy](https://img.shields.io/badge/-Easy-brightgreen) | Array, Hash Table | — | — | [C++](./217-contains-duplicate/contains-duplicate.cpp) |
+| 234 | [Palindrome Linked List](https://leetcode.com/problems/palindrome-linked-list) | ![Easy](https://img.shields.io/badge/-Easy-brightgreen) | Linked List, Two Pointers | 2 ms (80.40%) | 121.9 MB (38.48%) | [C++](./234-palindrome-linked-list/palindrome-linked-list.cpp) |
+| 240 | [Search a 2D Matrix II](https://leetcode.com/problems/search-a-2d-matrix-ii) ✳️ | ![Medium](https://img.shields.io/badge/-Medium-orange) | Matrix, Binary Search | — | — | [C++](./240-search-a-2d-matrix-ii/search-a-2d-matrix-ii.cpp) |
+| 242 | [Valid Anagram](https://leetcode.com/problems/valid-anagram) ✳️ | ![Easy](https://img.shields.io/badge/-Easy-brightgreen) | Hash Table, String | — | — | [C++](./242-valid-anagram/valid-anagram.cpp) |
+| 268 | [Missing Number](https://leetcode.com/problems/missing-number) ✳️ | ![Easy](https://img.shields.io/badge/-Easy-brightgreen) | Array, Bit Manipulation | — | — | [C++](./268-missing-number/missing-number.cpp) |
+| 283 | [Move Zeroes](https://leetcode.com/problems/move-zeroes) ✳️ | ![Easy](https://img.shields.io/badge/-Easy-brightgreen) | Array, Two Pointers | — | — | [C++](./283-move-zeroes/move-zeroes.cpp) |
+| 344 | [Reverse String](https://leetcode.com/problems/reverse-string) ✳️ | ![Easy](https://img.shields.io/badge/-Easy-brightgreen) | Two Pointers, String | — | — | [C++](./344-reverse-string/reverse-string.cpp) |
+| 485 | [Max Consecutive Ones](https://leetcode.com/problems/max-consecutive-ones) ✳️ | ![Easy](https://img.shields.io/badge/-Easy-brightgreen) | Array | — | — | [C++](./485-max-consecutive-ones/max-consecutive-ones.cpp) |
+| 509 | [Fibonacci Number](https://leetcode.com/problems/fibonacci-number) | ![Easy](https://img.shields.io/badge/-Easy-brightgreen) | Recursion, DP | 13 ms (24.79%) | 7.7 MB (53.89%) | [C++](./1013-fibonacci-number/fibonacci-number.cpp) |
+| 540 | [Single Element in a Sorted Array](https://leetcode.com/problems/single-element-in-a-sorted-array) | ![Medium](https://img.shields.io/badge/-Medium-orange) | Binary Search | 0 ms (100%) | 26.1 MB (65.22%) | [C++](./540-single-element-in-a-sorted-array/single-element-in-a-sorted-array.cpp) |
+| 704 | [Binary Search](https://leetcode.com/problems/binary-search) ✳️ | ![Easy](https://img.shields.io/badge/-Easy-brightgreen) | Binary Search | — | — | [C++](./792-binary-search/binary-search.cpp) |
+| 852 | [Peak Index in a Mountain Array](https://leetcode.com/problems/peak-index-in-a-mountain-array) ✳️ | ![Medium](https://img.shields.io/badge/-Medium-orange) | Binary Search | — | — | [C++](./882-peak-index-in-a-mountain-array/peak-index-in-a-mountain-array.cpp) |
+| 875 | [Koko Eating Bananas](https://leetcode.com/problems/koko-eating-bananas) ✳️ | ![Medium](https://img.shields.io/badge/-Medium-orange) | Binary Search on Answer | — | — | [C++](./907-koko-eating-bananas/koko-eating-bananas.cpp) |
+| 876 | [Middle of the Linked List](https://leetcode.com/problems/middle-of-the-linked-list) | ![Easy](https://img.shields.io/badge/-Easy-brightgreen) | Linked List, Two Pointers | 0 ms (100%) | 10 MB (22.27%) | [C++](./908-middle-of-the-linked-list/middle-of-the-linked-list.cpp) |
+| 2149 | [Rearrange Array Elements by Sign](https://leetcode.com/problems/rearrange-array-elements-by-sign) ✳️ | ![Medium](https://img.shields.io/badge/-Medium-orange) | Array, Two Pointers | — | — | [C++](./2271-rearrange-array-elements-by-sign/rearrange-array-elements-by-sign.cpp) |
+
+---
+
+## 🗓️ Timeline
+
+```mermaid
+timeline
+    title DSA Journey
+    section 2025
+        Sep : Search a 2D Matrix II : Rotate Image : Combination Sum
+    section 2026 · Arrays & Binary Search
+        Sep 8 : Koko Eating Bananas
+        Nov 6 : Two Sum : Maximum Subarray
+        Nov 7 : Binary Search : Max Product Subarray : Search in Rotated Array : Contains Duplicate : Trapping Rain Water (first Hard) : Best Time to Buy & Sell Stock
+        Nov 8 : Spiral Matrix : Search Insert Position : Max Consecutive Ones
+        Nov 9 : Valid Palindrome : Reverse String
+        Nov 10 : Valid Anagram
+        Nov 11 : Number of 1 Bits : Container With Most Water : Two Sum II : Peak Index in Mountain : Climbing Stairs
+        Nov 12-18 : Rotate Array : Move Zeroes : Remove Duplicates : Missing Number : Majority Element : Rearrange by Sign
+        Nov 20-23 : First & Last Position : Single Element : Pow(x, n) : Roman to Integer
+        Nov 25-27 : 3Sum : Fibonacci : Isomorphic Strings : Pascal's Triangle
+    section 2026 · Recursion & Linked List
+        Dec 20 : Subsets
+        Dec 21 : Reverse Linked List
+        Dec 22 : Remove Nth Node : Palindrome Linked List : Middle of the Linked List
+```
+
+---
+
+## 🗺️ Roadmap
+
+- [x] Arrays & Two Pointers (basics)
+- [x] Binary Search (basics)
+- [x] Recursion
+- [x] Linked List (basics)
+- [x] Matrix problems
+- [ ] Stack & Queue
+- [ ] Sliding Window
+- [ ] Trees & BST
+- [ ] Heaps / Priority Queue
+- [ ] Graphs (BFS / DFS)
+- [x] First **Hard** problem 🎯
+- [ ] Dynamic Programming (7 solved so far)
+- [ ] 50 problems solved
+
+---
+
+## 📈 Live Stats
+
+<div align="center">
+
+![GitHub Streak](https://streak-stats.demolab.com?user=PranjalRajJha&theme=tokyonight&hide_border=true)
+
+[![LeetCode Stats](https://leetcard.jacoblin.cool/pranjal_raj_jha?theme=dark&font=Nunito&ext=heatmap)](https://leetcode.com/u/pranjal_raj_jha/)
+
+</div>
+
+---
+
+## 📁 Repository Structure
+
+```
+dsa/
+├── <problem-id>-<problem-slug>/
+│   ├── README.md          # Problem statement
+│   └── <problem-slug>.cpp # My C++ solution
+└── README.md              # You are here
+```
+
+<div align="center">
+
+⭐ *Consistency beats intensity — keep solving!* ⭐
+
+</div>
