@@ -10,7 +10,7 @@ Solutions are written in **C++** and synced automatically from LeetCode with [Le
 ![Easy](https://img.shields.io/badge/Easy-25-brightgreen?style=for-the-badge)
 ![Medium](https://img.shields.io/badge/Medium-25-orange?style=for-the-badge)
 ![Hard](https://img.shields.io/badge/Hard-2-red?style=for-the-badge)
-![In Repo](https://img.shields.io/badge/In%20Repo-51-blueviolet?style=for-the-badge&logo=github)
+![In Repo](https://img.shields.io/badge/In%20Repo-52-blueviolet?style=for-the-badge&logo=github)
 ![Language](https://img.shields.io/badge/C++-100%25-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
 
 ![Last Commit](https://img.shields.io/github/last-commit/PranjalRajJha/dsa?style=flat-square)
@@ -25,7 +25,7 @@ Solutions are written in **C++** and synced automatically from LeetCode with [Le
 
 ### 🎯 Goal: 100 Problems
 
-<sub>Counts come from my [LeetCode profile](https://leetcode.com/u/pranjal_raj_jha/): <b>52</b> solved, <b>51</b> of them stored in this repo.</sub>
+<sub>Counts come from my [LeetCode profile](https://leetcode.com/u/pranjal_raj_jha/): <b>52</b> solved, all stored in this repo.</sub>
 
 ```
 Overall   [█████████████████████░░░░░░░░░░░░░░░░░░░]  52 / 100   (52%)
@@ -99,25 +99,25 @@ xychart-beta
 
 ### ⚡ Performance Snapshot
 
-- 🏆 **12 / 20** LeetSync-synced solutions run in **0 ms** (beats 100% on runtime)
+- 🏆 **13 / 23** LeetSync-synced solutions run in **0 ms** (beats 100% on runtime)
 - 💾 Best memory: **Rotate List** — beats **98.40%**
-- 🛠️ Needs a revisit: **3Sum** (59 ms, 19.46%) and **Fibonacci Number** (13 ms, 24.79%)
+- 🛠️ Needs a revisit: **3Sum** (59 ms, 19.46%), **Online Stock Span** (131 ms, 21.80%) and **Fibonacci Number** (13 ms, 24.79%)
 
 ---
 
 ## ✅ Solved Problems
 
-<sub>✳️ = solved before LeetSync was set up; the solution here is a rewritten version, so there are no runtime stats. 📄 = problem statement only, code not synced yet.</sub>
+<sub>✳️ = solved before LeetSync was set up; the solution here is a rewritten version, so there are no runtime stats.</sub>
 
 | # | Problem | Difficulty | Topic | Runtime | Memory | Solution |
 |:--:|:--|:--:|:--|:--:|:--:|:--:|
 | 1 | [Two Sum](https://leetcode.com/problems/two-sum) ✳️ | ![Easy](https://img.shields.io/badge/-Easy-brightgreen) | Array, Hash Table | — | — | [C++](./1-two-sum/two-sum.cpp) |
 | 2 | [Add Two Numbers](https://leetcode.com/problems/add-two-numbers) | ![Medium](https://img.shields.io/badge/-Medium-orange) | Linked List, Math | 2 ms (70.81%) | 77.2 MB (24.95%) | [C++](./2-add-two-numbers/add-two-numbers.cpp) |
 | 11 | [Container With Most Water](https://leetcode.com/problems/container-with-most-water) ✳️ | ![Medium](https://img.shields.io/badge/-Medium-orange) | Array, Two Pointers, Greedy | — | — | [C++](./11-container-with-most-water/container-with-most-water.cpp) |
-| 13 | [Roman to Integer](https://leetcode.com/problems/roman-to-integer) | ![Easy](https://img.shields.io/badge/-Easy-brightgreen) | Hashing, String | — | — | [📄](./13-roman-to-integer) |
+| 13 | [Roman to Integer](https://leetcode.com/problems/roman-to-integer) | ![Easy](https://img.shields.io/badge/-Easy-brightgreen) | Hashing, String | 1 ms (97.18%) | 10 MB (75.47%) | [C++](./13-roman-to-integer/roman-to-integer.cpp) |
 | 15 | [3Sum](https://leetcode.com/problems/3sum) | ![Medium](https://img.shields.io/badge/-Medium-orange) | Array, Two Pointers | 59 ms (19.46%) | 30.9 MB (21.30%) | [C++](./15-3sum/3sum.cpp) |
 | 19 | [Remove Nth Node From End of List](https://leetcode.com/problems/remove-nth-node-from-end-of-list) | ![Medium](https://img.shields.io/badge/-Medium-orange) | Linked List, Two Pointers | 0 ms (100%) | 15 MB (25.81%) | [C++](./19-remove-nth-node-from-end-of-list/remove-nth-node-from-end-of-list.cpp) |
-| 21 | [Merge Two Sorted Lists](https://leetcode.com/problems/merge-two-sorted-lists) | ![Easy](https://img.shields.io/badge/-Easy-brightgreen) | Linked List, Recursion | — | — | [📄](./21-merge-two-sorted-lists) |
+| 21 | [Merge Two Sorted Lists](https://leetcode.com/problems/merge-two-sorted-lists) | ![Easy](https://img.shields.io/badge/-Easy-brightgreen) | Linked List, Recursion | 0 ms (100%) | 19.6 MB (21.20%) | [C++](./21-merge-two-sorted-lists/merge-two-sorted-lists.cpp) |
 | 25 | [Reverse Nodes in k-Group](https://leetcode.com/problems/reverse-nodes-in-k-group) | ![Hard](https://img.shields.io/badge/-Hard-red) | Linked List, Recursion | 0 ms (100%) | 16.4 MB (36.08%) | [C++](./25-reverse-nodes-in-k-group/reverse-nodes-in-k-group.cpp) |
 | 26 | [Remove Duplicates from Sorted Array](https://leetcode.com/problems/remove-duplicates-from-sorted-array) ✳️ | ![Easy](https://img.shields.io/badge/-Easy-brightgreen) | Array, Two Pointers | — | — | [C++](./26-remove-duplicates-from-sorted-array/remove-duplicates-from-sorted-array.cpp) |
 | 33 | [Search in Rotated Sorted Array](https://leetcode.com/problems/search-in-rotated-sorted-array) ✳️ | ![Medium](https://img.shields.io/badge/-Medium-orange) | Binary Search | — | — | [C++](./33-search-in-rotated-sorted-array/search-in-rotated-sorted-array.cpp) |
@@ -160,7 +160,7 @@ xychart-beta
 | 852 | [Peak Index in a Mountain Array](https://leetcode.com/problems/peak-index-in-a-mountain-array) ✳️ | ![Medium](https://img.shields.io/badge/-Medium-orange) | Binary Search | — | — | [C++](./882-peak-index-in-a-mountain-array/peak-index-in-a-mountain-array.cpp) |
 | 875 | [Koko Eating Bananas](https://leetcode.com/problems/koko-eating-bananas) ✳️ | ![Medium](https://img.shields.io/badge/-Medium-orange) | Binary Search on Answer | — | — | [C++](./907-koko-eating-bananas/koko-eating-bananas.cpp) |
 | 876 | [Middle of the Linked List](https://leetcode.com/problems/middle-of-the-linked-list) | ![Easy](https://img.shields.io/badge/-Easy-brightgreen) | Linked List, Two Pointers | 0 ms (100%) | 10 MB (22.27%) | [C++](./908-middle-of-the-linked-list/middle-of-the-linked-list.cpp) |
-| 901 | [Online Stock Span](https://leetcode.com/problems/online-stock-span) | ![Medium](https://img.shields.io/badge/-Medium-orange) | Monotonic Stack, Design | — | — | — |
+| 901 | [Online Stock Span](https://leetcode.com/problems/online-stock-span) | ![Medium](https://img.shields.io/badge/-Medium-orange) | Monotonic Stack, Design | 131 ms (21.80%) | 102.3 MB (35.96%) | [C++](./937-online-stock-span/online-stock-span.cpp) |
 | 2095 | [Delete the Middle Node of a Linked List](https://leetcode.com/problems/delete-the-middle-node-of-a-linked-list) | ![Medium](https://img.shields.io/badge/-Medium-orange) | Linked List, Two Pointers | 1 ms (91.57%) | 311.9 MB (47.50%) | [C++](./2216-delete-the-middle-node-of-a-linked-list/delete-the-middle-node-of-a-linked-list.cpp) |
 | 2149 | [Rearrange Array Elements by Sign](https://leetcode.com/problems/rearrange-array-elements-by-sign) ✳️ | ![Medium](https://img.shields.io/badge/-Medium-orange) | Array, Two Pointers | — | — | [C++](./2271-rearrange-array-elements-by-sign/rearrange-array-elements-by-sign.cpp) |
 
