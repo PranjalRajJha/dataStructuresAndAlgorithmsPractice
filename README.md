@@ -10,7 +10,7 @@ Solutions are written in **C++** and synced automatically from LeetCode with [Le
 ![Easy](https://img.shields.io/badge/Easy-29-brightgreen?style=for-the-badge)
 ![Medium](https://img.shields.io/badge/Medium-27-orange?style=for-the-badge)
 ![Hard](https://img.shields.io/badge/Hard-3-red?style=for-the-badge)
-![In Repo](https://img.shields.io/badge/In%20Repo-58-blueviolet?style=for-the-badge&logo=github)
+![In Repo](https://img.shields.io/badge/In%20Repo-59-blueviolet?style=for-the-badge&logo=github)
 ![Language](https://img.shields.io/badge/C++-100%25-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
 
 ![Last Commit](https://img.shields.io/github/last-commit/PranjalRajJha/dsa?style=flat-square)
@@ -25,7 +25,7 @@ Solutions are written in **C++** and synced automatically from LeetCode with [Le
 
 ### 🎯 Goal: 100 Problems
 
-<sub>Counts come from my [LeetCode profile](https://leetcode.com/u/pranjal_raj_jha/): <b>59</b> solved, <b>58</b> of them stored in this repo.</sub>
+<sub>Counts come from my [LeetCode profile](https://leetcode.com/u/pranjal_raj_jha/): <b>59</b> solved, all stored in this repo.</sub>
 
 ```
 Overall   [████████████████████████░░░░░░░░░░░░░░░░]  59 / 100   (59%)
@@ -102,7 +102,7 @@ xychart-beta
 
 ### ⚡ Performance Snapshot
 
-- 🏆 **15 / 29** LeetSync-synced solutions run in **0 ms** (beats 100% on runtime)
+- 🏆 **16 / 30** LeetSync-synced solutions run in **0 ms** (beats 100% on runtime)
 - 💾 Best memory: **Rotate List** — beats **98.40%**
 - 🛠️ Needs a revisit: **First Unique Character in a String** (19 ms, 17.97%), **3Sum** (59 ms, 19.46%), **Online Stock Span** (131 ms, 21.80%) and **Fibonacci Number** (13 ms, 24.79%)
 
@@ -110,7 +110,7 @@ xychart-beta
 
 ## ✅ Solved Problems
 
-<sub>✳️ = solved before LeetSync was set up; the solution here is a rewritten version, so there are no runtime stats. 📄 = problem statement only, code not synced yet.</sub>
+<sub>✳️ = solved before LeetSync was set up; the solution here is a rewritten version, so there are no runtime stats.</sub>
 
 | # | Problem | Difficulty | Topic | Runtime | Memory | Solution |
 |:--:|:--|:--:|:--|:--:|:--:|:--:|
@@ -152,7 +152,7 @@ xychart-beta
 | 205 | [Isomorphic Strings](https://leetcode.com/problems/isomorphic-strings) | ![Easy](https://img.shields.io/badge/-Easy-brightgreen) | Hashing, String | 0 ms (100%) | 9.2 MB (74.33%) | [C++](./205-isomorphic-strings/isomorphic-strings.cpp) |
 | 206 | [Reverse Linked List](https://leetcode.com/problems/reverse-linked-list) | ![Easy](https://img.shields.io/badge/-Easy-brightgreen) | Linked List | 0 ms (100%) | 13.2 MB (73.29%) | [C++](./206-reverse-linked-list/reverse-linked-list.cpp) |
 | 217 | [Contains Duplicate](https://leetcode.com/problems/contains-duplicate) ✳️ | ![Easy](https://img.shields.io/badge/-Easy-brightgreen) | Array, Hash Table | — | — | [C++](./217-contains-duplicate/contains-duplicate.cpp) |
-| 225 | [Implement Stack using Queues](https://leetcode.com/problems/implement-stack-using-queues) | ![Easy](https://img.shields.io/badge/-Easy-brightgreen) | Stack, Queue, Design | — | — | [📄](./225-implement-stack-using-queues) |
+| 225 | [Implement Stack using Queues](https://leetcode.com/problems/implement-stack-using-queues) | ![Easy](https://img.shields.io/badge/-Easy-brightgreen) | Stack, Queue, Design | 0 ms (100%) | 10.2 MB (9.67%) | [C++](./225-implement-stack-using-queues/implement-stack-using-queues.cpp) |
 | 232 | [Implement Queue using Stacks](https://leetcode.com/problems/implement-queue-using-stacks) | ![Easy](https://img.shields.io/badge/-Easy-brightgreen) | Stack, Queue, Design | 0 ms (100%) | 10.2 MB (17.79%) | [C++](./232-implement-queue-using-stacks/implement-queue-using-stacks.cpp) |
 | 234 | [Palindrome Linked List](https://leetcode.com/problems/palindrome-linked-list) | ![Easy](https://img.shields.io/badge/-Easy-brightgreen) | Linked List, Two Pointers | 2 ms (80.40%) | 121.9 MB (38.48%) | [C++](./234-palindrome-linked-list/palindrome-linked-list.cpp) |
 | 240 | [Search a 2D Matrix II](https://leetcode.com/problems/search-a-2d-matrix-ii) ✳️ | ![Medium](https://img.shields.io/badge/-Medium-orange) | Matrix, Binary Search | — | — | [C++](./240-search-a-2d-matrix-ii/search-a-2d-matrix-ii.cpp) |
