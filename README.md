@@ -10,7 +10,7 @@ Solutions are written in **C++** and synced automatically from LeetCode with [Le
 ![Easy](https://img.shields.io/badge/Easy-40-brightgreen?style=for-the-badge)
 ![Medium](https://img.shields.io/badge/Medium-36-orange?style=for-the-badge)
 ![Hard](https://img.shields.io/badge/Hard-5-red?style=for-the-badge)
-![In Repo](https://img.shields.io/badge/In%20Repo-80-blueviolet?style=for-the-badge&logo=github)
+![In Repo](https://img.shields.io/badge/In%20Repo-81-blueviolet?style=for-the-badge&logo=github)
 ![Language](https://img.shields.io/badge/C++-100%25-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
 
 ![Last Commit](https://img.shields.io/github/last-commit/PranjalRajJha/dsa?style=flat-square)
@@ -25,7 +25,7 @@ Solutions are written in **C++** and synced automatically from LeetCode with [Le
 
 ### 🎯 Goal: 100 Problems
 
-<sub>Counts come from my [LeetCode profile](https://leetcode.com/u/pranjal_raj_jha/): <b>81</b> solved, <b>80</b> of them stored in this repo.</sub>
+<sub>Counts come from my [LeetCode profile](https://leetcode.com/u/pranjal_raj_jha/): <b>81</b> solved, all stored in this repo.</sub>
 
 ```
 Overall   [████████████████████████████████░░░░░░░░]  81 / 100   (81%)
@@ -108,7 +108,7 @@ xychart-beta
 
 ### ⚡ Performance Snapshot
 
-- 🏆 **22 / 51** LeetSync-synced solutions run in **0 ms** (beats 100% on runtime)
+- 🏆 **23 / 52** LeetSync-synced solutions run in **0 ms** (beats 100% on runtime)
 - 💾 Best memory: **Jump Game** — beats **98.91%**
 - 🛠️ Needs a revisit: **First Unique Character in a String** (19 ms, 17.97%), **3Sum** (59 ms, 19.46%), **Online Stock Span** (131 ms, 21.80%) and **Fibonacci Number** (13 ms, 24.79%)
 
@@ -158,7 +158,7 @@ xychart-beta
 | 141 | [Linked List Cycle](https://leetcode.com/problems/linked-list-cycle) | ![Easy](https://img.shields.io/badge/-Easy-brightgreen) | Linked List, Two Pointers | 7 ms (95.52%) | 11.7 MB (78.19%) | [C++](./141-linked-list-cycle/linked-list-cycle.cpp) |
 | 142 | [Linked List Cycle II](https://leetcode.com/problems/linked-list-cycle-ii) | ![Medium](https://img.shields.io/badge/-Medium-orange) | Linked List, Two Pointers | 7 ms (74.91%) | 11.3 MB (58.15%) | [C++](./142-linked-list-cycle-ii/linked-list-cycle-ii.cpp) |
 | 144 | [Binary Tree Preorder Traversal](https://leetcode.com/problems/binary-tree-preorder-traversal) | ![Easy](https://img.shields.io/badge/-Easy-brightgreen) | Binary Tree, DFS | 0 ms (100%) | 10.9 MB (61.91%) | [C++](./144-binary-tree-preorder-traversal/binary-tree-preorder-traversal.cpp) |
-| 145 | [Binary Tree Postorder Traversal](https://leetcode.com/problems/binary-tree-postorder-traversal) | ![Easy](https://img.shields.io/badge/-Easy-brightgreen) | Binary Tree, DFS | — | — | — |
+| 145 | [Binary Tree Postorder Traversal](https://leetcode.com/problems/binary-tree-postorder-traversal) | ![Easy](https://img.shields.io/badge/-Easy-brightgreen) | Binary Tree, DFS | 0 ms (100%) | 11.1 MB (14.87%) | [C++](./145-binary-tree-postorder-traversal/binary-tree-postorder-traversal.cpp) |
 | 148 | [Sort List](https://leetcode.com/problems/sort-list) | ![Medium](https://img.shields.io/badge/-Medium-orange) | Linked List, Sorting | 11 ms (90.08%) | 57.7 MB (58.83%) | [C++](./148-sort-list/sort-list.cpp) |
 | 152 | [Maximum Product Subarray](https://leetcode.com/problems/maximum-product-subarray) ✳️ | ![Medium](https://img.shields.io/badge/-Medium-orange) | Array, DP | — | — | [C++](./152-maximum-product-subarray/maximum-product-subarray.cpp) |
 | 160 | [Intersection of Two Linked Lists](https://leetcode.com/problems/intersection-of-two-linked-lists) | ![Easy](https://img.shields.io/badge/-Easy-brightgreen) | Linked List, Two Pointers | 57 ms (62.46%) | 23.9 MB (37.64%) | [C++](./160-intersection-of-two-linked-lists/intersection-of-two-linked-lists.cpp) |
