@@ -6,11 +6,11 @@
 Solutions are written in **C++** and synced automatically from LeetCode with [LeetSync](https://github.com/LeetSync/LeetSync).
 
 [![LeetCode](https://img.shields.io/badge/LeetCode-pranjal__raj__jha-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/pranjal_raj_jha/)
-![Solved](https://img.shields.io/badge/Solved-70-blue?style=for-the-badge&logo=leetcode&logoColor=white)
-![Easy](https://img.shields.io/badge/Easy-34-brightgreen?style=for-the-badge)
-![Medium](https://img.shields.io/badge/Medium-32-orange?style=for-the-badge)
-![Hard](https://img.shields.io/badge/Hard-4-red?style=for-the-badge)
-![In Repo](https://img.shields.io/badge/In%20Repo-70-blueviolet?style=for-the-badge&logo=github)
+![Solved](https://img.shields.io/badge/Solved-81-blue?style=for-the-badge&logo=leetcode&logoColor=white)
+![Easy](https://img.shields.io/badge/Easy-40-brightgreen?style=for-the-badge)
+![Medium](https://img.shields.io/badge/Medium-36-orange?style=for-the-badge)
+![Hard](https://img.shields.io/badge/Hard-5-red?style=for-the-badge)
+![In Repo](https://img.shields.io/badge/In%20Repo-81-blueviolet?style=for-the-badge&logo=github)
 ![Language](https://img.shields.io/badge/C++-100%25-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
 
 ![Last Commit](https://img.shields.io/github/last-commit/PranjalRajJha/dsa?style=flat-square)
@@ -25,13 +25,13 @@ Solutions are written in **C++** and synced automatically from LeetCode with [Le
 
 ### 🎯 Goal: 100 Problems
 
-<sub>Counts come from my [LeetCode profile](https://leetcode.com/u/pranjal_raj_jha/): <b>70</b> solved, all stored in this repo.</sub>
+<sub>Counts come from my [LeetCode profile](https://leetcode.com/u/pranjal_raj_jha/): <b>81</b> solved, all stored in this repo.</sub>
 
 ```
-Overall   [████████████████████████████░░░░░░░░░░░░]  70 / 100   (70%)
-Easy      [██████████████████████████████████░░░░░░]  34 / 40    (85%)
-Medium    [██████████████████████████░░░░░░░░░░░░░░]  32 / 50    (64%)
-Hard      [████████████████░░░░░░░░░░░░░░░░░░░░░░░░]   4 / 10    (40%)
+Overall   [████████████████████████████████░░░░░░░░]  81 / 100   (81%)
+Easy      [████████████████████████████████████████]  40 / 40    (100%) ✅
+Medium    [█████████████████████████████░░░░░░░░░░░]  36 / 50    (72%)
+Hard      [████████████████████░░░░░░░░░░░░░░░░░░░░]   5 / 10    (50%)
 ```
 
 ### 🥧 Difficulty Split
@@ -39,9 +39,9 @@ Hard      [████████████████░░░░░░░
 ```mermaid
 pie showData
     title Problems by Difficulty
-    "Easy" : 34
-    "Medium" : 32
-    "Hard" : 4
+    "Easy" : 40
+    "Medium" : 36
+    "Hard" : 5
 ```
 
 ### 🧩 Topics Covered
@@ -49,44 +49,49 @@ pie showData
 ```mermaid
 pie showData
     title Problems by Topic (LeetCode tags)
-    "Array" : 41
+    "Array" : 45
     "Two Pointers" : 20
     "Binary Search" : 10
-    "Dynamic Programming" : 11
-    "Hash Table" : 12
+    "Dynamic Programming" : 12
+    "Hash Table" : 13
     "Math" : 8
-    "String" : 7
-    "Sorting" : 10
+    "String" : 9
+    "Sorting" : 11
     "Linked List" : 15
     "Recursion" : 7
-    "Stack" : 11
-    "Greedy" : 7
+    "Stack" : 15
+    "Greedy" : 9
+    "Binary Tree" : 5
 ```
 
 | Topic | Progress | Solved |
 |:--|:--|:--:|
-| 📦 Array | ![](https://geps.dev/progress/100) | 41 |
-| 👉 Two Pointers | ![](https://geps.dev/progress/49) | 20 |
-| 🔗 Linked List | ![](https://geps.dev/progress/37) | 15 |
-| #️⃣ Hash Table | ![](https://geps.dev/progress/29) | 12 |
-| 🧮 Dynamic Programming | ![](https://geps.dev/progress/27) | 11 |
-| 📚 Stack | ![](https://geps.dev/progress/27) | 11 |
-| 🔍 Binary Search | ![](https://geps.dev/progress/24) | 10 |
-| 📶 Sorting | ![](https://geps.dev/progress/24) | 10 |
-| ➗ Math | ![](https://geps.dev/progress/20) | 8 |
-| ♻️ Recursion | ![](https://geps.dev/progress/17) | 7 |
-| 🔤 String | ![](https://geps.dev/progress/17) | 7 |
-| 💰 Greedy | ![](https://geps.dev/progress/17) | 7 |
-| ✂️ Divide and Conquer | ![](https://geps.dev/progress/15) | 6 |
-| 📉 Monotonic Stack | ![](https://geps.dev/progress/15) | 6 |
+| 📦 Array | ![](https://geps.dev/progress/100) | 45 |
+| 👉 Two Pointers | ![](https://geps.dev/progress/44) | 20 |
+| 🔗 Linked List | ![](https://geps.dev/progress/33) | 15 |
+| 📚 Stack | ![](https://geps.dev/progress/33) | 15 |
+| #️⃣ Hash Table | ![](https://geps.dev/progress/29) | 13 |
+| 🧮 Dynamic Programming | ![](https://geps.dev/progress/27) | 12 |
+| 📶 Sorting | ![](https://geps.dev/progress/24) | 11 |
+| 🔍 Binary Search | ![](https://geps.dev/progress/22) | 10 |
+| 🔤 String | ![](https://geps.dev/progress/20) | 9 |
+| 💰 Greedy | ![](https://geps.dev/progress/20) | 9 |
+| ➗ Math | ![](https://geps.dev/progress/18) | 8 |
+| ♻️ Recursion | ![](https://geps.dev/progress/16) | 7 |
+| ✂️ Divide and Conquer | ![](https://geps.dev/progress/13) | 6 |
+| 📉 Monotonic Stack | ![](https://geps.dev/progress/13) | 6 |
+| 🌲 Binary Tree | ![](https://geps.dev/progress/11) | 5 |
+| 🤿 Depth-First Search | ![](https://geps.dev/progress/9) | 4 |
 | 🧠 Bit Manipulation | ![](https://geps.dev/progress/7) | 3 |
 | 🔲 Matrix | ![](https://geps.dev/progress/7) | 3 |
 | 🚶 Queue | ![](https://geps.dev/progress/7) | 3 |
 | 🏗️ Design | ![](https://geps.dev/progress/7) | 3 |
 | 🎮 Simulation | ![](https://geps.dev/progress/7) | 3 |
-| 🌳 Backtracking | ![](https://geps.dev/progress/5) | 2 |
+| 🌳 Backtracking | ![](https://geps.dev/progress/4) | 2 |
+| 🌐 Breadth-First Search | ![](https://geps.dev/progress/4) | 2 |
 | 🌊 Data Stream | ![](https://geps.dev/progress/2) | 1 |
 | ⛰️ Heap (Priority Queue) | ![](https://geps.dev/progress/2) | 1 |
+| 🕸️ Graph Theory | ![](https://geps.dev/progress/2) | 1 |
 
 <sub>Bars are relative to the most-practised topic (Array). A problem can have several tags.</sub>
 
@@ -95,15 +100,15 @@ pie showData
 ```mermaid
 xychart-beta
     title "Problems Solved Over Time"
-    x-axis ["Sep '25", "Sep 8", "Nov 6", "Nov 7", "Nov 8", "Nov 9", "Nov 10", "Nov 11", "Nov 12", "Nov 13", "Nov 14", "Nov 16", "Nov 17", "Nov 18", "Nov 20", "Nov 21", "Nov 22", "Nov 23", "Nov 25", "Nov 26", "Nov 27", "Dec 20", "Dec 21", "Dec 22", "Dec 23", "Dec 24", "Dec 25", "Dec 26", "Dec 27", "Dec 28", "Dec 29", "Dec 30"]
-    y-axis "Total Solved" 0 --> 80
-    bar [3, 4, 6, 12, 15, 17, 18, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 35, 36, 37, 38, 39, 42, 45, 48, 50, 56, 60, 61, 69, 70]
-    line [3, 4, 6, 12, 15, 17, 18, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 35, 36, 37, 38, 39, 42, 45, 48, 50, 56, 60, 61, 69, 70]
+    x-axis ["Sep '25", "Sep 8", "Nov 6", "Nov 7", "Nov 8", "Nov 9", "Nov 10", "Nov 11", "Nov 12", "Nov 13", "Nov 14", "Nov 16", "Nov 17", "Nov 18", "Nov 20", "Nov 21", "Nov 22", "Nov 23", "Nov 25", "Nov 26", "Nov 27", "Dec 20", "Dec 21", "Dec 22", "Dec 23", "Dec 24", "Dec 25", "Dec 26", "Dec 27", "Dec 28", "Dec 29", "Dec 30", "Dec 31"]
+    y-axis "Total Solved" 0 --> 100
+    bar [3, 4, 6, 12, 15, 17, 18, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 35, 36, 37, 38, 39, 42, 45, 48, 50, 56, 60, 61, 69, 72, 81]
+    line [3, 4, 6, 12, 15, 17, 18, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 35, 36, 37, 38, 39, 42, 45, 48, 50, 56, 60, 61, 69, 72, 81]
 ```
 
 ### ⚡ Performance Snapshot
 
-- 🏆 **18 / 41** LeetSync-synced solutions run in **0 ms** (beats 100% on runtime)
+- 🏆 **23 / 52** LeetSync-synced solutions run in **0 ms** (beats 100% on runtime)
 - 💾 Best memory: **Jump Game** — beats **98.91%**
 - 🛠️ Needs a revisit: **First Unique Character in a String** (19 ms, 17.97%), **3Sum** (59 ms, 19.46%), **Online Stock Span** (131 ms, 21.80%) and **Fibonacci Number** (13 ms, 24.79%)
 
@@ -137,15 +142,23 @@ xychart-beta
 | 53 | [Maximum Subarray](https://leetcode.com/problems/maximum-subarray) ✳️ | ![Medium](https://img.shields.io/badge/-Medium-orange) | Array, DP (Kadane) | — | — | [C++](./53-maximum-subarray/maximum-subarray.cpp) |
 | 54 | [Spiral Matrix](https://leetcode.com/problems/spiral-matrix) ✳️ | ![Medium](https://img.shields.io/badge/-Medium-orange) | Matrix, Simulation | — | — | [C++](./54-spiral-matrix/spiral-matrix.cpp) |
 | 55 | [Jump Game](https://leetcode.com/problems/jump-game) | ![Medium](https://img.shields.io/badge/-Medium-orange) | Greedy, DP | 0 ms (100%) | 51.9 MB (98.91%) | [C++](./55-jump-game/jump-game.cpp) |
+| 56 | [Merge Intervals](https://leetcode.com/problems/merge-intervals) | ![Medium](https://img.shields.io/badge/-Medium-orange) | Array, Sorting | 6 ms (49.93%) | 23.6 MB (84.28%) | [C++](./56-merge-intervals/merge-intervals.cpp) |
+| 57 | [Insert Interval](https://leetcode.com/problems/insert-interval) | ![Medium](https://img.shields.io/badge/-Medium-orange) | Array | 1 ms (46.75%) | 21.7 MB (54.23%) | [C++](./57-insert-interval/insert-interval.cpp) |
 | 61 | [Rotate List](https://leetcode.com/problems/rotate-list) | ![Medium](https://img.shields.io/badge/-Medium-orange) | Linked List, Two Pointers | 0 ms (100%) | 16.1 MB (98.40%) | [C++](./61-rotate-list/rotate-list.cpp) |
 | 70 | [Climbing Stairs](https://leetcode.com/problems/climbing-stairs) ✳️ | ![Easy](https://img.shields.io/badge/-Easy-brightgreen) | DP, Recursion | — | — | [C++](./70-climbing-stairs/climbing-stairs.cpp) |
 | 78 | [Subsets](https://leetcode.com/problems/subsets) | ![Medium](https://img.shields.io/badge/-Medium-orange) | Backtracking, Bit Manipulation | 0 ms (100%) | 9.7 MB (86.40%) | [C++](./78-subsets/subsets.cpp) |
 | 84 | [Largest Rectangle in Histogram](https://leetcode.com/problems/largest-rectangle-in-histogram) | ![Hard](https://img.shields.io/badge/-Hard-red) | Monotonic Stack | 20 ms (71.95%) | 81.1 MB (82.51%) | [C++](./84-largest-rectangle-in-histogram/largest-rectangle-in-histogram.cpp) |
+| 94 | [Binary Tree Inorder Traversal](https://leetcode.com/problems/binary-tree-inorder-traversal) | ![Easy](https://img.shields.io/badge/-Easy-brightgreen) | Binary Tree, DFS | 0 ms (100%) | 11 MB (23.94%) | [C++](./94-binary-tree-inorder-traversal/binary-tree-inorder-traversal.cpp) |
+| 102 | [Binary Tree Level Order Traversal](https://leetcode.com/problems/binary-tree-level-order-traversal) | ![Medium](https://img.shields.io/badge/-Medium-orange) | Binary Tree, BFS | 1 ms (75.63%) | 17 MB (49.83%) | [C++](./102-binary-tree-level-order-traversal/binary-tree-level-order-traversal.cpp) |
+| 104 | [Maximum Depth of Binary Tree](https://leetcode.com/problems/maximum-depth-of-binary-tree) | ![Easy](https://img.shields.io/badge/-Easy-brightgreen) | Binary Tree, DFS | 2 ms (5.30%) | 22 MB (74.17%) | [C++](./104-maximum-depth-of-binary-tree/maximum-depth-of-binary-tree.cpp) |
 | 118 | [Pascal's Triangle](https://leetcode.com/problems/pascals-triangle) | ![Easy](https://img.shields.io/badge/-Easy-brightgreen) | Array, DP | 0 ms (100%) | 9.8 MB (25.50%) | [C++](./118-pascals-triangle/pascals-triangle.cpp) |
 | 121 | [Best Time to Buy and Sell Stock](https://leetcode.com/problems/best-time-to-buy-and-sell-stock) ✳️ | ![Easy](https://img.shields.io/badge/-Easy-brightgreen) | Array, DP | — | — | [C++](./121-best-time-to-buy-and-sell-stock/best-time-to-buy-and-sell-stock.cpp) |
 | 125 | [Valid Palindrome](https://leetcode.com/problems/valid-palindrome) ✳️ | ![Easy](https://img.shields.io/badge/-Easy-brightgreen) | Two Pointers, String | — | — | [C++](./125-valid-palindrome/valid-palindrome.cpp) |
+| 135 | [Candy](https://leetcode.com/problems/candy) | ![Hard](https://img.shields.io/badge/-Hard-red) | Greedy, Array | 3 ms (82.61%) | 68.1 MB (92.26%) | [C++](./135-candy/candy.cpp) |
 | 141 | [Linked List Cycle](https://leetcode.com/problems/linked-list-cycle) | ![Easy](https://img.shields.io/badge/-Easy-brightgreen) | Linked List, Two Pointers | 7 ms (95.52%) | 11.7 MB (78.19%) | [C++](./141-linked-list-cycle/linked-list-cycle.cpp) |
 | 142 | [Linked List Cycle II](https://leetcode.com/problems/linked-list-cycle-ii) | ![Medium](https://img.shields.io/badge/-Medium-orange) | Linked List, Two Pointers | 7 ms (74.91%) | 11.3 MB (58.15%) | [C++](./142-linked-list-cycle-ii/linked-list-cycle-ii.cpp) |
+| 144 | [Binary Tree Preorder Traversal](https://leetcode.com/problems/binary-tree-preorder-traversal) | ![Easy](https://img.shields.io/badge/-Easy-brightgreen) | Binary Tree, DFS | 0 ms (100%) | 10.9 MB (61.91%) | [C++](./144-binary-tree-preorder-traversal/binary-tree-preorder-traversal.cpp) |
+| 145 | [Binary Tree Postorder Traversal](https://leetcode.com/problems/binary-tree-postorder-traversal) | ![Easy](https://img.shields.io/badge/-Easy-brightgreen) | Binary Tree, DFS | 0 ms (100%) | 11.1 MB (14.87%) | [C++](./145-binary-tree-postorder-traversal/binary-tree-postorder-traversal.cpp) |
 | 148 | [Sort List](https://leetcode.com/problems/sort-list) | ![Medium](https://img.shields.io/badge/-Medium-orange) | Linked List, Sorting | 11 ms (90.08%) | 57.7 MB (58.83%) | [C++](./148-sort-list/sort-list.cpp) |
 | 152 | [Maximum Product Subarray](https://leetcode.com/problems/maximum-product-subarray) ✳️ | ![Medium](https://img.shields.io/badge/-Medium-orange) | Array, DP | — | — | [C++](./152-maximum-product-subarray/maximum-product-subarray.cpp) |
 | 160 | [Intersection of Two Linked Lists](https://leetcode.com/problems/intersection-of-two-linked-lists) | ![Easy](https://img.shields.io/badge/-Easy-brightgreen) | Linked List, Two Pointers | 57 ms (62.46%) | 23.9 MB (37.64%) | [C++](./160-intersection-of-two-linked-lists/intersection-of-two-linked-lists.cpp) |
@@ -173,6 +186,7 @@ xychart-beta
 | 503 | [Next Greater Element II](https://leetcode.com/problems/next-greater-element-ii) | ![Medium](https://img.shields.io/badge/-Medium-orange) | Array, Monotonic Stack | 4 ms (71.76%) | 28.5 MB (24.61%) | [C++](./503-next-greater-element-ii/next-greater-element-ii.cpp) |
 | 509 | [Fibonacci Number](https://leetcode.com/problems/fibonacci-number) | ![Easy](https://img.shields.io/badge/-Easy-brightgreen) | Recursion, DP | 13 ms (24.79%) | 7.7 MB (53.89%) | [C++](./1013-fibonacci-number/fibonacci-number.cpp) |
 | 540 | [Single Element in a Sorted Array](https://leetcode.com/problems/single-element-in-a-sorted-array) | ![Medium](https://img.shields.io/badge/-Medium-orange) | Binary Search | 0 ms (100%) | 26.1 MB (65.22%) | [C++](./540-single-element-in-a-sorted-array/single-element-in-a-sorted-array.cpp) |
+| 678 | [Valid Parenthesis String](https://leetcode.com/problems/valid-parenthesis-string) | ![Medium](https://img.shields.io/badge/-Medium-orange) | Greedy, String | 0 ms (100%) | 8.2 MB (22.30%) | [C++](./678-valid-parenthesis-string/valid-parenthesis-string.cpp) |
 | 704 | [Binary Search](https://leetcode.com/problems/binary-search) ✳️ | ![Easy](https://img.shields.io/badge/-Easy-brightgreen) | Binary Search | — | — | [C++](./792-binary-search/binary-search.cpp) |
 | 735 | [Asteroid Collision](https://leetcode.com/problems/asteroid-collision) | ![Medium](https://img.shields.io/badge/-Medium-orange) | Stack, Simulation | 1 ms (59.54%) | 22.1 MB (45.22%) | [C++](./735-asteroid-collision/asteroid-collision.cpp) |
 | 852 | [Peak Index in a Mountain Array](https://leetcode.com/problems/peak-index-in-a-mountain-array) ✳️ | ![Medium](https://img.shields.io/badge/-Medium-orange) | Binary Search | — | — | [C++](./882-peak-index-in-a-mountain-array/peak-index-in-a-mountain-array.cpp) |
@@ -183,6 +197,8 @@ xychart-beta
 | 907 | [Sum of Subarray Minimums](https://leetcode.com/problems/sum-of-subarray-minimums) | ![Medium](https://img.shields.io/badge/-Medium-orange) | Monotonic Stack, DP | 84 ms (35.20%) | 193.3 MB (63.68%) | [C++](./943-sum-of-subarray-minimums/sum-of-subarray-minimums.cpp) |
 | 1200 | [Minimum Absolute Difference](https://leetcode.com/problems/minimum-absolute-difference) | ![Easy](https://img.shields.io/badge/-Easy-brightgreen) | Array, Sorting | 17 ms (42.12%) | 36.4 MB (87.08%) | [C++](./1306-minimum-absolute-difference/minimum-absolute-difference.cpp) |
 | 1710 | [Maximum Units on a Truck](https://leetcode.com/problems/maximum-units-on-a-truck) | ![Easy](https://img.shields.io/badge/-Easy-brightgreen) | Greedy, Sorting | 3 ms (68.18%) | 19.9 MB (38.15%) | [C++](./1829-maximum-units-on-a-truck/maximum-units-on-a-truck.cpp) |
+| 1791 | [Find Center of Star Graph](https://leetcode.com/problems/find-center-of-star-graph) | ![Easy](https://img.shields.io/badge/-Easy-brightgreen) | Graph | 0 ms (100%) | 98.9 MB (80.30%) | [C++](./1916-find-center-of-star-graph/find-center-of-star-graph.cpp) |
+| 2053 | [Kth Distinct String in an Array](https://leetcode.com/problems/kth-distinct-string-in-an-array) | ![Easy](https://img.shields.io/badge/-Easy-brightgreen) | Hash Table, String | 9 ms (34.23%) | 18.4 MB (42.29%) | [C++](./2163-kth-distinct-string-in-an-array/kth-distinct-string-in-an-array.cpp) |
 | 2095 | [Delete the Middle Node of a Linked List](https://leetcode.com/problems/delete-the-middle-node-of-a-linked-list) | ![Medium](https://img.shields.io/badge/-Medium-orange) | Linked List, Two Pointers | 1 ms (91.57%) | 311.9 MB (47.50%) | [C++](./2216-delete-the-middle-node-of-a-linked-list/delete-the-middle-node-of-a-linked-list.cpp) |
 | 2149 | [Rearrange Array Elements by Sign](https://leetcode.com/problems/rearrange-array-elements-by-sign) ✳️ | ![Medium](https://img.shields.io/badge/-Medium-orange) | Array, Two Pointers | — | — | [C++](./2271-rearrange-array-elements-by-sign/rearrange-array-elements-by-sign.cpp) |
 
@@ -220,7 +236,10 @@ timeline
         Dec 29 : Asteroid Collision : Sum of Subarray Minimums
     section 2026 · Greedy
         Dec 29 : Non-overlapping Intervals : Maximum Units on a Truck : Minimum Absolute Difference : Assign Cookies : Lemonade Change : Jump Game
-        Dec 30 : Jump Game II
+        Dec 30 : Jump Game II : Insert Interval : Merge Intervals
+        Dec 31 : Valid Parenthesis String : Kth Distinct String in an Array : Candy (Hard)
+    section 2026 · Trees & Graphs
+        Dec 31 : Find Center of Star Graph : Preorder Traversal : Inorder Traversal : Postorder Traversal : Level Order Traversal : Maximum Depth of Binary Tree
 ```
 
 ---
@@ -233,13 +252,13 @@ timeline
 - [x] Linked List (basics)
 - [x] Matrix problems
 - [x] Stack & Queue (basics)
-- [ ] Greedy (7 solved so far)
+- [ ] Greedy (9 solved so far)
 - [ ] Sliding Window
-- [ ] Trees & BST
+- [ ] Trees & BST (5 solved so far)
 - [ ] Heaps / Priority Queue (1 solved so far)
-- [ ] Graphs (BFS / DFS)
+- [ ] Graphs (BFS / DFS) (1 solved so far)
 - [x] First **Hard** problem 🎯
-- [ ] Dynamic Programming (11 solved so far)
+- [ ] Dynamic Programming (12 solved so far)
 - [x] 50 problems solved
 
 ---
