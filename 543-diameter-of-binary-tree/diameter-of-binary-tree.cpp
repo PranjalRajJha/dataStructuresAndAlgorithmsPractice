@@ -6,29 +6,23 @@
  *     TreeNode *right;
  *     TreeNode() : val(0), left(nullptr), right(nullptr) {}
  *     TreeNode(int x) : val(x), left(nullptr), right(nullptr) {}
- *     TreeNode(int x, TreeNode *left, TreeNode *right) : val(x), left(left),
- * right(right) {}
+ *     TreeNode(int x, TreeNode *left, TreeNode *right) : val(x), left(left), right(right) {}
  * };
  */
 class Solution {
 public:
-    int findHt(TreeNode* root) {
-        if (root == NULL) {
+    int findHt(TreeNode* root,int &diameter){
+        if(root==NULL){
             return 0;
         }
-        int leftHt = findHt(root->left);
-        int rightHt = findHt(root->right);
-        return max(leftHt,rightHt) + 1;
+        int leftHt = findHt(root->left,diameter);
+        int rightHt = findHt(root->right,diameter);
+        diameter = max(diameter,leftHt+rightHt);
+        return 1 + max(leftHt, rightHt);
     }
-    int findDiameter(TreeNode* root) {
-        if (root == NULL) {
-            return 0;
-        }
-        int currDia = findHt(root->left)+findHt(root->right);
-        int leftDia = findDiameter(root->left);
-        int rightDia = findDiameter(root->right);
-        int Dia= max({leftDia, rightDia, currDia});
-        return Dia;
+    int diameterOfBinaryTree(TreeNode* root) {
+        int diameter = 0;
+        findHt(root,diameter);
+        return diameter;
     }
-    int diameterOfBinaryTree(TreeNode* root) { return findDiameter(root); }
 };
